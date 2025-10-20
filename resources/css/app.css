@@ -1,0 +1,9 @@
+@import './select2-custom.css';
+
+.bg-f6edff {
+    background-color: #f6edff;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
